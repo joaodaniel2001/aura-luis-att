@@ -26,3 +26,88 @@
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
     transition: transform 0.3s ease;
 }
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #e67e22; /* Cor de terra/guerreiro */
+}
+
+/* COMMIT 4: Estilização da Imagem do Personagem */
+.card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #e67e22;
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px rgba(230, 126, 34, 0.4);
+}
+
+/* COMMIT 5: Tipografia e Títulos */
+h1 {
+    font-size: 1.8rem;
+    color: #e67e22;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.descricao {
+    font-style: italic;
+    font-size: 0.9rem;
+    color: #bdc3c7;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+/* COMMIT 6: Seção de Habilidades (Lista) */
+.habilidades {
+    text-align: left;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.habilidades h2 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #e67e22;
+    display: inline-block;
+}
+
+.habilidades ul {
+    list-style: none;
+}
+
+.habilidades li {
+    font-size: 0.85rem;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+}
+
+.habilidades li::before {
+    content: "⚔️";
+    margin-right: 8px;
+    font-size: 0.7rem;
+}
+
+/* COMMIT 7: Características e Ajustes Finais */
+.caracteristicas {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+    font-size: 0.9rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 15px;
+}
+
+.caracteristicas h2 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.caracteristicas p strong {
+    color: #e67e22;
+}
