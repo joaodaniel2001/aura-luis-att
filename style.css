@@ -29,10 +29,9 @@
 
 .card:hover {
     transform: translateY(-10px);
-    border-color: #e67e22; /* Cor de terra/guerreiro */
+    border-color: #e67e22;
 }
 
-/* COMMIT 4: Estilização da Imagem do Personagem */
 .card img {
     width: 150px;
     height: 150px;
@@ -43,7 +42,6 @@
     box-shadow: 0 0 20px rgba(230, 126, 34, 0.4);
 }
 
-/* COMMIT 5: Tipografia e Títulos */
 h1 {
     font-size: 1.8rem;
     color: #e67e22;
@@ -60,7 +58,6 @@ h1 {
     line-height: 1.4;
 }
 
-/* COMMIT 6: Seção de Habilidades (Lista) */
 .habilidades {
     text-align: left;
     background: rgba(0, 0, 0, 0.2);
@@ -93,7 +90,6 @@ h1 {
     font-size: 0.7rem;
 }
 
-/* COMMIT 7: Características e Ajustes Finais */
 .caracteristicas {
     display: grid;
     grid-template-columns: 1fr;
